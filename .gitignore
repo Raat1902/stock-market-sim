@@ -1,0 +1,17 @@
+# Compiled output
+out/
+*.class
+
+# Save file (don’t upload your progress)
+save.txt
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# IntelliJ
+.idea/
+*.iml
